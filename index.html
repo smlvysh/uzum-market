@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Uzum market</title>
     <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
     <header>
-         <div class="flex items-center justify-between bg-[#f0f2f5] py-[5px] px-[150px]">
+         <div class="flex items-center justify-between bg-[#f0f2f5] py-[5px] px-[160px] max-md:hidden">
                 <span class="flex items-center justify-center gap-[10px]"> <svg width="12" height="15" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M1 6C1 3.23858 3.23858 1 6 1C8.7614 1 11 3.23858 11 6C11 8.2317 9.8079 10.2429 8.5153 11.7262C7.8738 12.4623 7.2212 13.0525 6.7097 13.4561C6.4536 13.6582 6.2375 13.8098 6.0802 13.9082C6.0504 13.9268 6.0237 13.9429 6 13.9567C5.9763 13.9429 5.9496 13.9268 5.9198 13.9082C5.7625 13.8098 5.5464 13.6582 5.2903 13.4561C4.7788 13.0525 4.1262 12.4623 3.48471 11.7262C2.19208 10.2429 1 8.2317 1 6ZM6 0C2.68629 0 0 2.68629 0 6C0 8.5808 1.36827 10.8196 2.73081 12.3832C3.41691 13.1705 4.1156 13.803 4.6709 14.2411C4.9482 14.46 5.1944 14.634 5.3897 14.7561C5.4866 14.8167 5.5778 14.8688 5.6582 14.9076C5.6982 14.9269 5.7428 14.9465 5.7889 14.9623C5.8251 14.9747 5.9044 15 6 15C6.0956 15 6.1749 14.9747 6.2111 14.9623C6.2572 14.9465 6.3018 14.9269 6.3418 14.9076C6.4222 14.8688 6.5134 14.8167 6.6103 14.7561C6.8056 14.634 7.0518 14.46 7.3291 14.2411C7.8844 13.803 8.5831 13.1705 9.2692 12.3832C10.6317 10.8196 12 8.5808 12 6C12 2.68629 9.3137 0 6 0ZM5 6C5 5.4477 5.4477 5 6 5C6.5523 5 7 5.4477 7 6C7 6.5523 6.5523 7 6 7C5.4477 7 5 6.5523 5 6ZM6 4C4.8954 4 4 4.89543 4 6C4 7.1046 4.8954 8 6 8C7.1046 8 8 7.1046 8 6C8 4.89543 7.1046 4 6 4Z" fill="#1F2026" />
 </svg><p>Shahar:</p><a href="#" class="font-[500] text-[14px] underlined">Toshkent</a></span>
@@ -17,12 +18,84 @@
     <a href="#" class="hover:text-[#7000ff]">Uzumda soting</a>
     <a href="#" class="hover:text-[#7000ff]">Savol javoblar</a>
     <a href="#"  class="hover:text-[#7000ff]">Buyurtmalarim</a>
-    <a href="#"  class="hover:text-[#7000ff] flex items-center justify-center"><img src="./img/logo.svg" alt=""> <p>O'zbekcha</p></a>
+    <a href="#"  class="hover:text-[#7000ff] flex items-center justify-center"><img src="./img/uzb.svg" alt=""> <p>O'zbekcha</p></a>
 </span></div>
-        <div class="container1">
+        <div class="container1 flex items-center justify-between py-[30px]">
            <img src="./img/logo.png" alt="">
-           
+           <div class="hidden max-xl:block">
+            <i class="fa-solid fa-bars" style="color: #7a4efd;"></i>
+           </div>
+           <div class="flex items-center justify-center gap-[10px] max-xl:hidden">
+            <div class="w-[120px] h-[40px] bg-[#e5e5ff] text-[#7f4dff] font-[500] flex items-center justify-center gap-[10px] rounded-[5px]">
+                <img src="./img/square.svg" alt=""> <p>Katalog</p>
+            </div>
+            <div class="w-[530px] h-[40px] rounded-[5px] border border-solid border-[rgba(54,55,64,0.2)] flex items-center justify-between pl-[20px]">
+            <input type="text" placeholder="Mahsulotlar va turkumlar izlash" class="text-[#757575] flex-1"> <button class="w-[80px] bg-[#edeff2] h-[40px] flex items-center justify-center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 6.5C11.5 9.2614 9.2614 11.5 6.5 11.5C3.73858 11.5 1.5 9.2614 1.5 6.5C1.5 3.73858 3.73858 1.5 6.5 1.5C9.2614 1.5 11.5 3.73858 11.5 6.5ZM10.3398 11.7451C9.264 12.5341 7.9364 13 6.5 13C2.91015 13 0 10.0899 0 6.5C0 2.91015 2.91015 0 6.5 0C10.0899 0 13 2.91015 13 6.5C13 7.9364 12.5341 9.264 11.7451 10.3398L15.709 14.3036C16.097 14.6917 16.097 15.3209 15.709 15.709C15.3209 16.097 14.6917 16.097 14.3036 15.709L10.3398 11.7451Z" fill="#4D4F59" />
+</svg></button>
+            </div>
+           </div>
+           <div class="flex items-center gap-[20px] max-xl:hidden">
+            <span class="flex items-center justify-center gap-[10px]"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 3C9.79086 3 8 4.79086 8 7V8C8 10.2091 9.79086 12 12 12C14.2091 12 16 10.2091 16 8V7C16 4.79086 14.2091 3 12 3ZM9.5 7C9.5 5.61929 10.6193 4.5 12 4.5C13.3807 4.5 14.5 5.61929 14.5 7V8C14.5 9.38071 13.3807 10.5 12 10.5C10.6193 10.5 9.5 9.38071 9.5 8V7ZM5.50232 19.3686C5.97321 16.2577 9.01803 14.5 12.0022 14.5C14.9858 14.5 18.031 16.2577 18.5019 19.3686C18.5046 19.3866 18.5025 19.3972 18.5 19.4048C18.497 19.4137 18.4903 19.4269 18.4759 19.442C18.4453 19.4741 18.3894 19.5039 18.3171 19.5039H5.68718C5.61487 19.5039 5.55898 19.4741 5.52838 19.442C5.51394 19.4269 5.50726 19.4137 5.50427 19.4048C5.50174 19.3972 5.49961 19.3865 5.50232 19.3686ZM12.0022 13C8.57321 13 4.64037 15.0404 4.01922 19.1441C3.85624 20.2208 4.75727 21.0039 5.68718 21.0039H18.3171C19.247 21.0039 20.148 20.2208 19.985 19.1441C19.3638 15.0404 15.4306 13 12.0022 13Z" fill="#1F2026" />
+</svg> <p>Kirish</p></span>
+<span  class="flex items-center justify-center gap-[10px]">
+    <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M5.5 1.5C3.26935 1.5 1.5 3.30906 1.5 5.5C1.5 6.4282 1.87684 7.4436 2.5487 8.5105C3.21692 9.5716 4.14148 10.6274 5.15127 11.6219C6.55769 13.007 8.0318 14.1879 9.1708 15.1003C9.4734 15.3427 9.7523 15.5661 10 15.7694C10.2477 15.5661 10.5266 15.3427 10.8292 15.1003C11.9682 14.1879 13.4423 13.007 14.8487 11.6219C15.8585 10.6274 16.7831 9.5716 17.4513 8.5105C18.1232 7.4436 18.5 6.4282 18.5 5.5C18.5 3.30898 16.7314 1.5 14.5 1.5C12.3473 1.5 11.0738 3.20226 10.7262 3.74742C10.3889 4.27655 9.6111 4.27653 9.2738 3.74742C8.9262 3.20225 7.65273 1.5 5.5 1.5ZM0 5.5C0 2.49094 2.43065 0 5.5 0C7.73143 0 9.2249 1.30207 10 2.21581C10.7751 1.30207 12.2686 0 14.5 0C17.5702 0 20 2.49102 20 5.5C20 6.8218 19.4706 8.1189 18.7206 9.3098C17.9669 10.5066 16.954 11.6539 15.9013 12.6906C14.4429 14.1269 12.808 15.4384 11.6502 16.3672C11.1649 16.7565 10.7634 17.0786 10.4939 17.3144C10.2111 17.5619 9.7889 17.5619 9.5061 17.3144C9.2366 17.0786 8.8351 16.7565 8.3498 16.3672C7.19201 15.4384 5.55712 14.1269 4.09873 12.6906C3.04602 11.6539 2.03308 10.5066 1.27942 9.3098C0.52941 8.1189 0 6.8218 0 5.5Z" fill="#1F2026" />
+</svg> <p>Saralangan</p>
+</span>
+<span  class="flex items-center justify-center gap-[10px]">
+    <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M5 4.5C5 2.88779 6.2402 1.5 8 1.5C9.7598 1.5 11 2.88779 11 4.5V5.5H5V4.5ZM3.5 7V9.5H5V7H11V9.5H12.5V7H14.5V17.75C14.5 18.1642 14.1642 18.5 13.75 18.5H2.25C1.83579 18.5 1.5 18.1642 1.5 17.75V7H3.5ZM3.5 5.5V4.5C3.5 2.11221 5.35984 0 8 0C10.6402 0 12.5 2.11221 12.5 4.5V5.5H15.25H16V6.25V17.75C16 18.9926 14.9926 20 13.75 20H2.25C1.00736 20 0 18.9926 0 17.75V6.25V5.5H0.75H3.5Z" fill="#1F2026" />
+</svg> <p>Savat</p>
+</span>
+           </div>
         </div>
     </header>
+    <main>
+        <div class="container1">
+            <img src="./img/showcase.png" alt="">
+        </div>
+    </main>
+
+    <footer class="mt-[50px]">
+        <div class="container1 flex flex-col gap-[30px]">
+            <div class="flex items-center justify-between">
+            <ul class="font-[400] text-[14px] text-[#8b8e99] flex flex-col items-start justify-center gap-[10px]">
+        <h2 class="text-black font-[500] text-[16px]">Biz haqimizda</h2>
+                <li>Topshirish punktlari</li>
+                <li>Vakansiyalar</li>
+            </ul>
+
+            <ul class="font-[400] text-[14px] text-[#8b8e99] flex flex-col items-start justify-center gap-[10px]">
+        <h2 class="text-black font-[500] text-[16px]">Foydalanuvchilarga</h2>
+                <li>Biz bilan bogʻlanish</li>
+                <li>Savol-Javob</li>
+            </ul>
+
+             <ul class="font-[400] text-[14px] text-[#8b8e99] flex flex-col items-start justify-center gap-[10px]">
+        <h2 class="text-black font-[500] text-[16px]">Tadbirkorlarga</h2>
+                <li> </li>
+                <li>Sotuvchi kabinetiga kirish</li>
+            </ul>
+
+             <ul class="font-[400] text-[14px] text-[#8b8e99] flex flex-col items-start justify-center gap-[10px]">
+        <h2 class="text-black font-[500] text-[16px]">Ilovani yuklab olish</h2>
+                <li><a href="#">AppStore</a> <a href="#">Google Play</a> </li>
+            </ul>
+</div>
+<div class="flex flex-col items-end gap-[20px]">
+     <h2 class="text-black font-[500] text-[16px]">Uzum ijtimoiy tarmoqlarda</h2>
+     <span class="flex items-center justify-center gap-[5px]">
+        <img src="./img/inst.png" alt="">
+        <img src="./img/tg.png" alt="">
+        <img src="./img/fb.png" alt="">
+        <img src="./img/yt.png" alt="">
+     </span>
+</div>
+
+
+        </div>
+    </footer>
 </body>
 </html>
